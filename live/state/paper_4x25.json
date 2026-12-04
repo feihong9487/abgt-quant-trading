@@ -40,7 +40,7 @@
     "BNB/USDT": 3.2361516034985423
   },
   "started": true,
-  "last_processed": "2026-12-02",
+  "last_processed": "2026-12-03",
   "history": [
     {
       "date": "2026-10-01",
@@ -3233,6 +3233,52 @@
       },
       "pending": {},
       "fills": []
+    },
+    {
+      "date": "2026-12-03",
+      "nav": 8483.273691913044,
+      "bh_nav": 6175.342019375721,
+      "ratio": 1.3737334167558604,
+      "ratio_dd": 0.0,
+      "nav_dd": -0.16799556799082904,
+      "roll90": null,
+      "roll180": null,
+      "roll365": null,
+      "cash": 8483.273691913044,
+      "positions": {
+        "BTC/USDT": 0.0,
+        "ETH/USDT": 0.0,
+        "SOL/USDT": 0.0,
+        "BNB/USDT": 0.0
+      },
+      "regime": {
+        "BTC/USDT": {
+          "on": false,
+          "close": 52853.16,
+          "ema": 68373.8084741483,
+          "dist_pct": -0.22699698642670396
+        },
+        "ETH/USDT": {
+          "on": false,
+          "close": 1614.46,
+          "ema": 1975.1234232322001,
+          "dist_pct": -0.18260298014287668
+        },
+        "SOL/USDT": {
+          "on": false,
+          "close": 68.76,
+          "ema": 83.07716798758348,
+          "dist_pct": -0.17233577328638938
+        },
+        "BNB/USDT": {
+          "on": false,
+          "close": 519.16,
+          "ema": 628.3806356976745,
+          "dist_pct": -0.1738128603794573
+        }
+      },
+      "pending": {},
+      "fills": []
     }
   ],
   "fills": [
@@ -3477,6 +3523,6 @@
       "reason": "趨勢結束"
     }
   ],
-  "ratio_hwm": 1.3182132010938383,
+  "ratio_hwm": 1.3737334167558604,
   "nav_hwm": 10196.18810374262
 }
