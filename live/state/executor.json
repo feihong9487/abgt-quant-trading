@@ -5054,6 +5054,60 @@
           "ETH/USDT": 0.0
         }
       }
+    },
+    "2026-12-26": {
+      "status": "done",
+      "started": "2026-12-27T00:05:10+00:00",
+      "decision": {
+        "BTC/USDT": {
+          "bar": "2026-12-26",
+          "close": 49345.75,
+          "ema": 55493.51751409913,
+          "on": false,
+          "dist_pct": -0.1107835255268721
+        },
+        "ETH/USDT": {
+          "bar": "2026-12-26",
+          "close": 1579.52,
+          "ema": 1681.105096840546,
+          "on": false,
+          "dist_pct": -0.06042757054955339
+        }
+      },
+      "targets": {
+        "BTC/USDT": 0.0,
+        "ETH/USDT": 0.0
+      },
+      "orders": [],
+      "attempt": 1,
+      "reset": false,
+      "finished": "2026-12-27T00:05:11+00:00",
+      "fills": [],
+      "reconcile": {
+        "ok": true,
+        "rows": {
+          "BTC": {
+            "account": 1.0,
+            "sleeve": 0.0,
+            "ok": true
+          },
+          "ETH": {
+            "account": 1.0,
+            "sleeve": 0.0,
+            "ok": true
+          },
+          "USDT": {
+            "account": 10000.0,
+            "sleeve": 8631.201502799999,
+            "ok": true
+          }
+        },
+        "nav": 8631.201502799999,
+        "exposure": {
+          "BTC/USDT": 0.0,
+          "ETH/USDT": 0.0
+        }
+      }
     }
   },
   "fills": [
